@@ -1,16 +1,43 @@
-## Hi there 👋
+# Olá, eu sou a Mychel 👋
 
-<!--
-**MycCyberSec/MycCyberSec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Pentester | Web, Mobile & API Security | Segurança Ofensiva**
 
-Here are some ideas to get you started:
+Analista de Segurança da Informação com 4 anos em testes de intrusão, atuando principalmente para clientes do setor financeiro: bancos, bancos digitais, fintechs, cooperativas de crédito, adquirentes e seguradoras. Pós-graduada em Offensive Cyber Security pela FIAP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Em números
+
+| | |
+|---|---|
+| **67** | testes de intrusão concluídos (2022–2026) |
+| **22** | clientes atendidos, em mais de 10 segmentos |
+| **37 / 15 / 11 / 4** | projetos Web / Mobile / API / Infraestrutura |
+| **42 / 21 / 4** | testes Gray Box / Black Box / White Box |
+
+## 🔍 Áreas de atuação
+
+- **Web Application Security**: OWASP WSTG, OWASP ASVS, OWASP Top 10
+- **Mobile Application Security**: Android e iOS, OWASP MASTG
+- **API Security**: OWASP API Security Top 10
+- **Infraestrutura e Active Directory**
+- **OSINT**: vazamentos de dados, credenciais expostas e superfície de ataque
+- **Relatórios técnicos e executivos**: classificação de risco com CVSS e recomendações de mitigação
+
+## 🛠️ Ferramentas
+
+`Burp Suite Professional` `Nmap` `Nessus` `Metasploit` `SQLMap` `ffuf` `Gobuster` `Amass` `Wireshark` `Hydra` `John the Ripper`
+
+**Linguagens:** `Python` `Bash` `PowerShell`
+
+## 🎓 Formação e certificações
+
+- Pós-graduação em Offensive Cyber Security, FIAP (2024)
+- Bacharelado em Sistemas de Informação, UNIP (2022)
+- Certified Red Team Analyst (CRTA), CyberWarFare Labs: em andamento
+
+## 📂 Neste perfil
+
+Write-ups de laboratórios, estudos de pentest mobile e web e ferramentas de apoio. Todo o conteúdo é feito em ambientes de laboratório e aplicações propositalmente vulneráveis.
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mychel%20Silva-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mychel-b-c-silva)
