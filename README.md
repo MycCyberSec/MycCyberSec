@@ -8,7 +8,7 @@ Analista de Segurança da Informação com `4 Anos` em testes de intrusão, atua
 
 | | |
 |---|---|
-| **+60** | Pentests Concluídos (2022–2026) |
+| **+60** | Pentests Concluídos |
 | **+20** | Clientes atendidos, em mais de 10 segmentos |
 | **+35 / +14 / +10 / +3** |  Web / Mobile / API / Infraestrutura |
 | **+40 / +20 / +5** | Gray Box / Black Box / White Box |
