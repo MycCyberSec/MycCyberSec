@@ -1,17 +1,17 @@
-# Olá, eu sou a Mychel 👋
+# Opa, tudo certo e nada resolvido? 😁
 
 **Pentester | Web, Mobile & API Security | Segurança Ofensiva**
 
-Analista de Segurança da Informação com 4 anos em testes de intrusão, atuando principalmente para clientes do setor financeiro: bancos, bancos digitais, fintechs, cooperativas de crédito, adquirentes e seguradoras. Pós-graduada em Offensive Cyber Security pela FIAP.
+Analista de Segurança da Informação com `4 Anos` em testes de intrusão, atuando principalmente para clientes do setor financeiro: bancos, bancos digitais, fintechs, cooperativas de crédito, adquirentes e seguradoras. Pós-graduada em Offensive Cyber Security pela FIAP.
 
 ## 📊 Em números
 
 | | |
 |---|---|
-| **+60** | testes de intrusão concluídos (2022–2026) |
-| **+20** | clientes atendidos, em mais de 10 segmentos |
-| **+35 / +14 / +10 / +3** | projetos Web / Mobile / API / Infraestrutura |
-| **+40 / +20 / +5** | testes Gray Box / Black Box / White Box |
+| **+60** | Pentests Concluídos (2022–2026) |
+| **+20** | Clientes atendidos, em mais de 10 segmentos |
+| **+35 / +14 / +10 / +3** |  Web / Mobile / API / Infraestrutura |
+| **+40 / +20 / +5** | Gray Box / Black Box / White Box |
 
 ## 🔍 Áreas de atuação
 
@@ -32,7 +32,7 @@ Analista de Segurança da Informação com 4 anos em testes de intrusão, atuand
 
 - Pós-graduação em Offensive Cyber Security, FIAP (2024)
 - Bacharelado em Sistemas de Informação, UNIP (2022)
-- Certified Red Team Analyst (CRTA), CyberWarFare Labs: em andamento
+- Certified Red Team Analyst (CRTA), CyberWarFare Labs: %...Em andamento...%
 
 ## 📂 Neste perfil
 
