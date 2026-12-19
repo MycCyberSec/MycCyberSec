@@ -8,10 +8,10 @@ Analista de Segurança da Informação com 4 anos em testes de intrusão, atuand
 
 | | |
 |---|---|
-| **67** | testes de intrusão concluídos (2022–2026) |
-| **22** | clientes atendidos, em mais de 10 segmentos |
-| **37 / 15 / 11 / 4** | projetos Web / Mobile / API / Infraestrutura |
-| **42 / 21 / 4** | testes Gray Box / Black Box / White Box |
+| **+60** | testes de intrusão concluídos (2022–2026) |
+| **+20** | clientes atendidos, em mais de 10 segmentos |
+| **+35 / +14 / +10 / +3** | projetos Web / Mobile / API / Infraestrutura |
+| **+40 / +20 / +5** | testes Gray Box / Black Box / White Box |
 
 ## 🔍 Áreas de atuação
 
